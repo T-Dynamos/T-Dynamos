@@ -11,4 +11,7 @@ Project | Repository
 </details>
 
 
+**Machine:** [ThinkPad T14s Gen 4](https://psref.lenovo.com/Product/ThinkPad/ThinkPad_T14s_Gen_4_AMD) · AMD Ryzen 7 PRO 7840U (8C/16T) · Radeon 780M · 32 GB RAM · 512 GB NVMe · EndeavourOS
+
+
 Check out some wallpapers on [my website](https://anshdadwal.is-a.dev/wallpapers/) (0_0)
